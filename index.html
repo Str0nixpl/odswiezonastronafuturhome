@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Futurhome — Elektryk Lublin | Instalacje elektryczne i pogotowie 24/7</title>
+<meta name="description" content="Futurhome — elektryk Lublin. Instalacje elektryczne, pogotowie 24/7, monitoring, alarmy i smart home. Ocena 5.0 w Google, dojazd nawet w 60 minut. Zadzwoń: 736 872 177.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Electrician",
+  "name": "Futurhome — Przemysław Huszaluk",
+  "telephone": "+48736872177",
+  "email": "biuro@futurhome.pl",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Lublin",
+    "addressCountry": "PL"
+  },
+  "areaServed": "Lublin i okolice",
+  "openingHours": "Mo-Su 00:00-23:59",
+  "priceRange": "$$",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "100"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Ile kosztuje wezwanie elektryka w Lublinie?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Koszt zależy od zakresu prac i pory wizyty. Po telefonie podajemy orientalną wycenę, a ostateczna kwota jest ustalana przed rozpoczęciem prac — bez niespodzianek na końcu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy Futurhome ma ubezpieczenie OC?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tak, każda realizacja jest objęta ubezpieczeniem OC, co daje pełne bezpieczeństwo zarówno dla mieszkania, jak i dla całego budynku."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak szybko mogę liczyć na pomoc w trybie pogotowia 24/7?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Na terenie Lublina i najbliższych okolic średni czas dojazdu wynosi około 60 minut, niezależnie od godziny — pogotowie elektryczne działa całą dobę, siedem dni w tygodniu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaki jest obszar działania firmy Futurhome?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Obsługujemy Lublin oraz okolice w radiusie ułatwiającym szybki dojazd — w przypadku dalszych lokalizacji termin ustalany jest indywidualnie."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy wykonujecie pomiary elektryczne i protokoły?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tak, wykonujemy pomiary ochronne instalacji oraz wydajemy protokoły wymagane przez administrację budynku, ubezpieczyciela lub straż pożarną."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy montujecie monitoring i smart home w starszych budynkach?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tak, monitoring CCTV, alarmy i automatykę domową montujemy zarówno w nowych, jak i starszych instalacjach — każdy projekt jest dopasowany indywidualnie do budynku."
+      }
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --navy:#0F172A;
+  --navy-light:#1E293B;
+  --orange:#F97316;
+  --orange-light:#FDBA74;
+  --white:#FFFFFF;
+  --paper:#F8FAFC;
+  --gray:#64748B;
+  --border:#E2E8F0;
+  --radius:18px;
+  --max-width:1280px;
+  --font-display:'Space Grotesk',sans-serif;
+  --font-body:'Inter',sans-serif;
+  --font-mono:'JetBrains Mono',monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:var(--font-body);
+  color:var(--navy);
+  background:var(--white);
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{display:block;max-width:100%;height:auto;}
+a{color:inherit;}
+.icon{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;}
+.sr-only{
+  position:absolute;width:1px;height:1px;overflow:hidden;
+  clip:rect(0,0,0,0);white-space:nowrap;
+}
+.skip-link{
+  position:absolute;left:-999px;top:0;background:var(--orange);color:#fff;
+  padding:.75rem 1.25rem;border-radius:0 0 10px 0;font-weight:600;z-index:1000;
+}
+.skip-link:focus{left:0;}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:2px solid var(--orange);outline-offset:3px;
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto;}
+  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;}
+}
+
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.6rem;
+  padding:1rem 2rem;border-radius:999px;font-family:var(--font-display);
+  font-weight:600;font-size:1rem;text-decoration:none;border:1.5px solid transparent;
+  transition:transform .25s ease,box-shadow .25s ease,background .25s ease,border-color .25s ease,color .25s ease;
+  cursor:pointer;white-space:nowrap;
+}
+.btn-primary{background:var(--orange);color:#fff;box-shadow:0 10px 30px -10px rgba(249,115,22,.55);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 36px -10px rgba(249,115,22,.65);}
+.btn-outline{border-color:rgba(255,255,255,.35);color:#fff;}
+.btn-outline:hover{background:rgba(255,255,255,.1);border-color:#fff;}
+.btn-lg{padding:1.15rem 2.4rem;font-size:1.05rem;}
+.btn-block{width:100%;}
+
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.6rem;font-family:var(--font-mono);
+  font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);
+  font-weight:600;
+}
+.eyebrow .dot{
+  width:8px;height:8px;border-radius:50%;background:var(--orange);
+  animation:pulse 2.2s infinite;
+}
+@keyframes pulse{
+  0%{box-shadow:0 0 0 0 rgba(249,115,22,.65);}
+  70%{box-shadow:0 0 0 10px rgba(249,115,22,0);}
+  100%{box-shadow:0 0 0 0 rgba(249,115,22,0);}
+}
+.eyebrow-light{color:var(--orange-light);}
+
+.section-head{max-width:680px;margin:0 auto 4.5rem;text-align:center;}
+.section-head h2{
+  font-family:var(--font-display);font-size:clamp(2rem,4vw,3rem);
+  font-weight:600;letter-spacing:-.02em;margin:.75rem 0 1.1rem;color:var(--navy);
+}
+.section-head p{color:var(--gray);font-size:1.05rem;}
+.section-head.light .eyebrow{justify-content:center;}
+.section-head.light h2{color:#fff;}
+.section-head.light p{color:rgba(255,255,255,.65);}
+
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease;}
+.reveal.in{opacity:1;transform:translateY(0);}
+.reveal-stagger.in > *{opacity:1;transform:translateY(0);}
+.reveal-stagger > *{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease;}
+.reveal-stagger.in > *:nth-child(1){transition-delay:.05s;}
+.reveal-stagger.in > *:nth-child(2){transition-delay:.12s;}
+.reveal-stagger.in > *:nth-child(3){transition-delay:.19s;}
+.reveal-stagger.in > *:nth-child(4){transition-delay:.26s;}
+.reveal-stagger.in > *:nth-child(5){transition-delay:.33s;}
+.reveal-stagger.in > *:nth-child(6){transition-delay:.4s;}
+
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;padding:1.4rem 0;
+  transition:background .35s ease,box-shadow .35s ease,padding .35s ease,backdrop-filter .35s ease;
+}
+.nav.scrolled{
+  background:rgba(15,23,42,.85);backdrop-filter:blur(14px);
+  box-shadow:0 1px 0 rgba(255,255,255,.06);padding:.9rem 0;
+}
+.nav-inner{
+  max-width:var(--max-width);margin:0 auto;padding:0 2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:2rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.65rem;font-family:var(--font-display);
+  font-weight:700;font-size:1.3rem;color:#fff;text-decoration:none;letter-spacing:-.02em;
+}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;background:var(--orange);
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;
+}
+.logo-mark .icon{width:18px;height:18px;color:#fff;}
+.nav-links{display:flex;gap:2.25rem;}
+.nav-links a{color:rgba(255,255,255,.78);text-decoration:none;font-size:.95rem;font-weight:500;transition:color .2s;}
+.nav-links a:hover{color:#fff;}
+.nav-cta{font-size:.9rem;padding:.75rem 1.5rem;flex-shrink:0;}
+@media (max-width:880px){.nav-links{display:none;}}
+@media (max-width:520px){.nav-cta span{display:none;}.nav-cta{padding:.75rem;border-radius:50%;width:46px;height:46px;}}
+
+.hero{
+  position:relative;min-height:100vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;
+}
+.hero-media{position:absolute;inset:0;}
+.hero-media img{width:100%;height:100%;object-fit:cover;}
+.hero-overlay{
+  position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(15,23,42,.55) 0%,rgba(15,23,42,.35) 38%,rgba(15,23,42,.97) 100%);
+}
+.hero-content{position:relative;z-index:2;max-width:var(--max-width);margin:0 auto;padding:9rem 2rem 5.5rem;width:100%;}
+.hero h1{
+  font-family:var(--font-display);font-size:clamp(2.4rem,5.5vw,4.6rem);
+  font-weight:700;letter-spacing:-.02em;line-height:1.08;max-width:17ch;margin-bottom:1.5rem;
+}
+.hero-sub{
+  font-size:clamp(1.05rem,1.6vw,1.3rem);color:rgba(255,255,255,.85);
+  max-width:46ch;margin-bottom:2.5rem;
+}
+.hero-actions{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:2.75rem;}
+.hero-meta{display:flex;gap:1.75rem;flex-wrap:wrap;font-size:.85rem;color:rgba(255,255,255,.7);font-family:var(--font-mono);}
+.hero-meta span{display:flex;align-items:center;gap:.55rem;}
+.hero-meta span::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--orange);flex-shrink:0;}
+
+.panel{background:var(--navy);color:#fff;padding:6.5rem 2rem;}
+.panel-inner{max-width:var(--max-width);margin:0 auto;}
+.switchboard{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;}
+.switch{
+  background:var(--navy-light);border:1px solid rgba(255,255,255,.07);
+  border-radius:var(--radius);padding:2.25rem 1.5rem;
+  display:flex;flex-direction:column;align-items:center;gap:1.1rem;text-align:center;
+}
+.switch-toggle{width:54px;height:28px;border-radius:999px;background:rgba(255,255,255,.08);position:relative;transition:background .5s ease;}
+.switch-knob{
+  width:20px;height:20px;border-radius:50%;background:#64748b;position:absolute;top:3px;left:3px;
+  transition:transform .5s cubic-bezier(.4,0,.2,1),background .5s ease,box-shadow .5s ease;
+}
+.switch.on .switch-toggle{background:rgba(249,115,22,.18);}
+.switch.on .switch-knob{transform:translateX(26px);background:var(--orange);box-shadow:0 0 18px 3px rgba(249,115,22,.7);}
+.switch-value{font-family:var(--font-display);font-size:clamp(2rem,4vw,2.75rem);font-weight:700;}
+.switch-label{font-size:.8rem;color:rgba(255,255,255,.55);font-family:var(--font-mono);letter-spacing:.06em;text-transform:uppercase;}
+@media (max-width:860px){.switchboard{grid-template-columns:repeat(2,1fr);}}
+
+.trust-strip{background:var(--paper);padding:2.25rem 2rem;border-bottom:1px solid var(--border);}
+.trust-inner{
+  max-width:var(--max-width);margin:0 auto;display:flex;justify-content:space-between;
+  flex-wrap:wrap;gap:1.25rem 2.5rem;
+}
+.trust-item{display:flex;align-items:center;gap:.7rem;font-size:.9rem;font-weight:500;color:var(--navy);}
+.trust-item .icon{width:20px;height:20px;color:var(--orange);flex-shrink:0;}
+
+.services{padding:7.5rem 2rem;max-width:var(--max-width);margin:0 auto;}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.75rem;}
+.service-card{
+  background:var(--paper);border:1px solid var(--border);border-radius:var(--radius);
+  padding:2.5rem 2.25rem;position:relative;overflow:hidden;
+  transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease;
+}
+.service-card:hover{transform:translateY(-6px);box-shadow:0 24px 48px -24px rgba(15,23,42,.25);border-color:rgba(249,115,22,.35);}
+.service-num{font-family:var(--font-mono);font-size:.75rem;letter-spacing:.16em;color:var(--orange);font-weight:600;}
+.service-icon{
+  width:54px;height:54px;border-radius:14px;background:var(--navy);
+  display:flex;align-items:center;justify-content:center;margin:1.35rem 0 1.5rem;
+}
+.service-icon .icon{width:24px;height:24px;color:var(--orange);}
+.service-card h3{font-family:var(--font-display);font-size:1.3rem;font-weight:600;margin-bottom:.6rem;color:var(--navy);}
+.service-card p{color:var(--gray);font-size:.95rem;margin-bottom:1.6rem;}
+.service-link{
+  font-size:.9rem;font-weight:600;color:var(--navy);text-decoration:none;
+  display:inline-flex;align-items:center;gap:.4rem;position:relative;padding-bottom:4px;
+}
+.service-link::after{content:'';position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--orange);transition:width .35s ease;}
+.service-card:hover .service-link::after{width:100%;}
+@media (max-width:980px){.services-grid{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:620px){.services-grid{grid-template-columns:1fr;}}
+
+.portfolio{padding:1rem 2rem 7.5rem;max-width:var(--max-width);margin:0 auto;}
+.portfolio-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:1.25rem;}
+.portfolio-item{position:relative;border-radius:var(--radius);overflow:hidden;}
+.portfolio-item.large{grid-column:span 2;grid-row:span 2;}
+.portfolio-item.wide{grid-column:span 2;}
+.portfolio-item img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease;}
+.portfolio-item:hover img{transform:scale(1.07);}
+.portfolio-overlay{
+  position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:1.6rem;
+  background:linear-gradient(180deg,transparent 35%,rgba(15,23,42,.92) 100%);
+}
+.portfolio-cat{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--orange-light);margin-bottom:.4rem;}
+.portfolio-overlay h3{color:#fff;font-family:var(--font-display);font-size:1.15rem;font-weight:600;}
+@media (max-width:980px){
+  .portfolio-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:240px;}
+  .portfolio-item.large{grid-column:span 2;grid-row:span 1;}
+  .portfolio-item.wide{grid-column:span 2;}
+}
+@media (max-width:600px){
+  .portfolio-grid{grid-template-columns:1fr;grid-auto-rows:260px;}
+  .portfolio-item.large,.portfolio-item.wide{grid-column:span 1;}
+}
+
+.testimonials{background:var(--navy);padding:7.5rem 0;overflow:hidden;}
+.slider{max-width:var(--max-width);margin:0 auto;padding:0 2rem;position:relative;}
+.slider-viewport{overflow:hidden;}
+.slider-track{display:flex;transition:transform .55s cubic-bezier(.4,0,.2,1);}
+.testimonial-card{flex:0 0 100%;display:flex;justify-content:center;padding:0 .5rem;}
+.testimonial-inner{
+  max-width:680px;width:100%;background:var(--navy-light);border:1px solid rgba(255,255,255,.07);
+  border-radius:var(--radius);padding:3rem;text-align:center;
+}
+.stars{color:var(--orange);font-size:1.3rem;letter-spacing:.25em;margin-bottom:1.5rem;}
+.testimonial-quote{font-family:var(--font-display);font-size:clamp(1.15rem,2vw,1.4rem);font-weight:500;color:#fff;line-height:1.55;margin-bottom:2rem;}
+.testimonial-author{display:flex;align-items:center;justify-content:center;gap:.9rem;}
+.testimonial-avatar{width:46px;height:46px;border-radius:50%;object-fit:cover;}
+.testimonial-name{font-weight:600;color:#fff;font-size:.95rem;}
+.testimonial-loc{font-size:.825rem;color:rgba(255,255,255,.5);}
+.slider-controls{display:flex;align-items:center;justify-content:center;gap:1.5rem;margin-top:2.5rem;}
+.slider-arrow{
+  width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.15);
+  background:transparent;color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;
+  transition:background .25s ease,border-color .25s ease;flex-shrink:0;
+}
+.slider-arrow:hover{background:rgba(249,115,22,.15);border-color:var(--orange);}
+.slider-arrow .icon{width:20px;height:20px;}
+.slider-dots{display:flex;gap:.55rem;}
+.slider-dot{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.2);border:none;cursor:pointer;transition:background .25s ease,transform .25s ease;padding:0;}
+.slider-dot.active{background:var(--orange);transform:scale(1.3);}
+
+.owner{padding:7.5rem 2rem;max-width:var(--max-width);margin:0 auto;display:grid;grid-template-columns:.9fr 1.1fr;gap:4rem;align-items:center;}
+.owner-media{border-radius:var(--radius);overflow:hidden;aspect-ratio:4/5;}
+.owner-media img{width:100%;height:100%;object-fit:cover;}
+.owner-content h2{font-family:var(--font-display);font-size:clamp(2rem,3.5vw,2.85rem);font-weight:700;color:var(--navy);margin:.6rem 0 .25rem;}
+.owner-role{font-family:var(--font-mono);font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:var(--orange);margin-bottom:1.6rem;display:block;}
+.owner-content p{color:var(--gray);margin-bottom:1.25rem;font-size:1.03rem;}
+.owner-signature{font-family:var(--font-display);font-size:1.5rem;font-weight:600;color:var(--navy);margin-top:1.5rem;}
+.owner-signature span{display:block;font-family:var(--font-mono);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gray);font-weight:500;margin-top:.35rem;}
+@media (max-width:900px){.owner{grid-template-columns:1fr;gap:2.5rem;}.owner-media{max-width:420px;margin:0 auto;}}
+
+.calculator{padding:7.5rem 2rem;background:var(--paper);}
+.calc-card{
+  max-width:var(--max-width);margin:0 auto;background:var(--navy);border-radius:28px;
+  padding:4rem;display:grid;grid-template-columns:.9fr 1.1fr;gap:3.5rem;color:#fff;position:relative;overflow:hidden;
+}
+.calc-info .eyebrow{margin-bottom:.5rem;}
+.calc-info h2{font-family:var(--font-display);font-size:clamp(1.8rem,3vw,2.5rem);font-weight:600;margin:.5rem 0 1.1rem;line-height:1.2;}
+.calc-info p{color:rgba(255,255,255,.65);font-size:1rem;}
+.calc-options{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;margin-bottom:1.75rem;}
+.calc-option{
+  display:flex;align-items:center;gap:.7rem;padding:.95rem 1.15rem;background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.09);border-radius:12px;cursor:pointer;font-size:.92rem;font-weight:500;
+  transition:border-color .25s ease,background .25s ease;
+}
+.calc-option:hover{border-color:rgba(249,115,22,.4);}
+.calc-option.checked{border-color:var(--orange);background:rgba(249,115,22,.09);}
+.calc-option input{accent-color:var(--orange);width:18px;height:18px;flex-shrink:0;}
+.calc-result{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:1.5rem;margin-bottom:1.75rem;}
+.calc-result-label{display:block;font-family:var(--font-mono);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--orange-light);margin-bottom:.5rem;}
+.calc-result-value{font-family:var(--font-display);font-size:1.85rem;font-weight:700;}
+.calc-contact{display:flex;gap:1rem;flex-wrap:wrap;}
+.calc-contact input{
+  flex:1;min-width:180px;padding:1.05rem 1.3rem;border-radius:999px;border:1px solid rgba(255,255,255,.15);
+  background:rgba(255,255,255,.04);color:#fff;font-size:.95rem;font-family:var(--font-body);
+}
+.calc-contact input::placeholder{color:rgba(255,255,255,.4);}
+.calc-note{font-size:.8rem;color:rgba(255,255,255,.45);margin-top:1.1rem;}
+.form-success{
+  display:none;background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.4);color:#86efac;
+  padding:1rem 1.25rem;border-radius:12px;font-size:.9rem;margin-top:1.1rem;font-weight:500;
+}
+.form-success.show{display:block;}
+@media (max-width:900px){.calc-card{grid-template-columns:1fr;padding:2.75rem;border-radius:24px;}.calc-options{grid-template-columns:1fr 1fr;}}
+@media (max-width:540px){.calc-options{grid-template-columns:1fr;}.calc-contact{flex-direction:column;}.calc-contact input{width:100%;}}
+
+.faq{padding:7.5rem 2rem;max-width:840px;margin:0 auto;}
+.faq-list{border-top:1px solid var(--border);}
+.faq-item{border-bottom:1px solid var(--border);}
+.faq-question{
+  width:100%;text-align:left;background:none;border:none;padding:1.6rem 0;
+  display:flex;justify-content:space-between;align-items:center;gap:1.5rem;
+  font-family:var(--font-display);font-size:1.08rem;font-weight:600;color:var(--navy);cursor:pointer;
+}
+.faq-icon{width:24px;height:24px;flex-shrink:0;position:relative;}
+.faq-icon::before,.faq-icon::after{
+  content:'';position:absolute;background:var(--orange);border-radius:2px;
+  transition:transform .3s ease,opacity .3s ease;
+}
+.faq-icon::before{width:14px;height:2px;top:11px;left:5px;}
+.faq-icon::after{width:2px;height:14px;top:5px;left:11px;}
+.faq-item.open .faq-icon::after{transform:rotate(90deg);opacity:0;}
+.faq-answer{max-height:0;overflow:hidden;transition:max-height .4s ease;}
+.faq-item.open .faq-answer{max-height:320px;}
+.faq-answer p{padding:0 0 1.6rem;color:var(--gray);font-size:.97rem;line-height:1.75;max-width:90%;}
+
+.contact{background:var(--navy);color:#fff;padding:7.5rem 2rem;}
+.contact-grid{max-width:var(--max-width);margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:4.5rem;align-items:center;}
+.contact-info h2{font-family:var(--font-display);font-size:clamp(1.9rem,3.5vw,2.85rem);font-weight:700;margin:.85rem 0 2.1rem;line-height:1.25;}
+.contact-details{margin-top:2.25rem;display:flex;flex-direction:column;gap:.65rem;color:rgba(255,255,255,.7);font-size:.97rem;}
+.contact-details span{display:flex;align-items:center;gap:.65rem;}
+.contact-details .icon{width:18px;height:18px;color:var(--orange);flex-shrink:0;}
+.contact-form{
+  display:flex;flex-direction:column;gap:1.1rem;background:rgba(255,255,255,.03);
+  border:1px solid rgba(255,255,255,.09);border-radius:var(--radius);padding:2.75rem;
+}
+.contact-form label{font-size:.78rem;font-family:var(--font-mono);letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:-.5rem;}
+.contact-form input,.contact-form select{
+  padding:1.05rem 1.3rem;border-radius:12px;border:1px solid rgba(255,255,255,.13);
+  background:rgba(255,255,255,.04);color:#fff;font-size:.95rem;font-family:var(--font-body);width:100%;
+}
+.contact-form select{color:rgba(255,255,255,.85);}
+.contact-form input::placeholder{color:rgba(255,255,255,.4);}
+@media (max-width:900px){.contact-grid{grid-template-columns:1fr;gap:2.75rem;}}
+
+.footer{background:#070D1B;color:rgba(255,255,255,.6);padding:4.5rem 2rem 2rem;}
+.footer-inner{
+  max-width:var(--max-width);margin:0 auto;display:flex;justify-content:space-between;
+  flex-wrap:wrap;gap:2.5rem;padding-bottom:2.5rem;border-bottom:1px solid rgba(255,255,255,.08);
+}
+.footer-brand .logo{color:#fff;margin-bottom:1.1rem;}
+.footer-brand p{max-width:300px;font-size:.9rem;line-height:1.75;}
+.footer-col h4{color:#fff;font-family:var(--font-display);font-size:.95rem;margin-bottom:1.1rem;}
+.footer-col a{display:block;color:rgba(255,255,255,.6);text-decoration:none;font-size:.9rem;margin-bottom:.65rem;transition:color .2s;}
+.footer-col a:hover{color:var(--orange);}
+.footer-bottom{
+  max-width:var(--max-width);margin:0 auto;padding-top:1.75rem;font-size:.82rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;
+}
+
+.mobile-cta{
+  position:fixed;bottom:0;left:0;right:0;z-index:200;display:none;
+  background:rgba(15,23,42,.97);backdrop-filter:blur(10px);border-top:1px solid rgba(255,255,255,.08);
+  padding:.6rem .8rem;gap:.6rem;
+}
+@media (max-width:768px){
+  .mobile-cta{display:flex;}
+  body{padding-bottom:5.2rem;}
+}
+.mobile-cta-btn{
+  flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.3rem;
+  padding:.6rem;border-radius:14px;text-decoration:none;color:rgba(255,255,255,.8);
+  font-size:.68rem;font-weight:600;font-family:var(--font-mono);text-transform:uppercase;letter-spacing:.05em;
+}
+.mobile-cta-btn .icon{width:22px;height:22px;}
+.mobile-cta-btn.call{background:var(--orange);color:#fff;}
+.mobile-cta-btn.whatsapp{color:#4ade80;}
+.mobile-cta-btn.form{color:rgba(255,255,255,.8);}
+</style>
+</head>
+<body>
+<a href="#hero" class="skip-link">Przejdź do treści</a>
+
+<svg style="display:none" aria-hidden="true">
+<symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6z" fill="currentColor"/></symbol>
+<symbol id="i-gauge" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 13 16 9"/><path d="M9 4h6"/></symbol>
+<symbol id="i-camera" viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="11" rx="2"/><circle cx="9" cy="11.5" r="2.6"/><path d="M16 9.5 22 7v9l-6-2.5z"/></symbol>
+<symbol id="i-bell" viewBox="0 0 24 24"><path d="M12 3a4 4 0 0 0-4 4v3c0 2.2-1.1 3.4-1.6 3.8a.6.6 0 0 0 .4 1h10.4a.6.6 0 0 0 .4-1c-.5-.4-1.6-1.6-1.6-3.8V7a4 4 0 0 0-4-4z"/><path d="M10 18.5a2 2 0 0 0 4 0"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.5 8.5 8 9 4.5-.5 8-4 8-9V5z"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5 11 15.5 16 9"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.2"/><path d="M5 21c0-4 3-6.5 7-6.5s7 2.5 7 6.5"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h3l1.5 4-2 1.5a11 11 0 0 0 5 5l1.5-2 4 1.5v3a2 2 0 0 1-2 2C9.5 19 5 14.5 5 6a2 2 0 0 1 0 0z"/></symbol>
+<symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M17.6 6.3A8.8 8.8 0 0 0 12.1 4 8.9 8.9 0 0 0 4 17.5L3 21l3.6-1A8.9 8.9 0 0 0 12.1 21a8.9 8.9 0 0 0 8.9-8.9 8.8 8.8 0 0 0-3.4-5.8z"/><path d="M9 9.6c0 3 2.5 5.4 5.4 5.4.6 0 1-.5.8-1l-.5-1.2c-.1-.3-.5-.4-.8-.3l-.9.4c-.8-.5-1.6-1.3-2.1-2.1l.4-.9c.1-.3 0-.7-.3-.8L9.9 8.7c-.5-.2-1 .2-1 .8z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-form" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6"/><path d="M9 12h6"/><path d="M9 16h3"/></symbol>
+<symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M15 6 9 12l6 6"/></symbol>
+<symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+</svg>
+
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#hero" class="logo">
+      <span class="logo-mark"><svg class="icon" stroke="none"><use href="#i-bolt"/></svg></span>
+      Futurhome
+    </a>
+    <div class="nav-links">
+      <a href="#uslugi">Usługi</a>
+      <a href="#realizacje">Realizacje</a>
+      <a href="#opinie">Opinie</a>
+      <a href="#o-nas">O nas</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <a href="tel:+48736872177" class="btn btn-primary nav-cta"><span>Zadzwoń: 736 872 177</span></a>
+  </div>
+</nav>
+
+<header class="hero" id="hero">
+  <div class="hero-media">
+    <img src="https://picsum.photos/seed/futurhome-elektryk/1800/1150" alt="Elektryk Futurhome podczas montażu rozdzielnicy elektrycznej w Lublinie" width="1800" height="1150" fetchpriority="high">
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="eyebrow"><span class="dot"></span> Pogotowie elektryczne 24/7 — aktywne teraz</p>
+    <h1>Profesjonalne instalacje elektryczne i pogotowie 24/7 w Lublinie.</h1>
+    <p class="hero-sub">Bezpieczne instalacje, szybki dojazd i 5‑gwiazdkowa obsługa potwierdzona opiniami klientów.</p>
+    <div class="hero-actions">
+      <a href="tel:+48736872177" class="btn btn-primary btn-lg">
+        <svg class="icon" style="width:18px;height:18px"><use href="#i-phone"/></svg>
+        Zadzwoń teraz
+      </a>
+      <a href="#kalkulator" class="btn btn-outline btn-lg">Darmowa wycena</a>
+    </div>
+    <div class="hero-meta">
+      <span>5.0★ w Google</span>
+      <span>Ubezpieczenie OC</span>
+      <span>Dojazd nawet w 60 minut</span>
+    </div>
+  </div>
+</header>
+
+<section class="panel">
+  <div class="panel-inner">
+    <div class="section-head light reveal">
+      <p class="eyebrow eyebrow-light"><span class="dot"></span> Rozdzielnica zaufania</p>
+      <h2>Liczby, które mówią same za siebie</h2>
+      <p>Każdy włącznik poniżej reprezentuje obietnicę, którą realnie spełniamy każdego dnia.</p>
+    </div>
+    <div class="switchboard reveal-stagger">
+      <div class="switch" data-target="5" data-decimal="1" data-suffix="★">
+        <div class="switch-toggle"><div class="switch-knob"></div></div>
+        <div class="switch-value">0</div>
+        <div class="switch-label">Ocena Google</div>
+      </div>
+      <div class="switch" data-target="24" data-suffix="/7">
+        <div class="switch-toggle"><div class="switch-knob"></div></div>
+        <div class="switch-value">0</div>
+        <div class="switch-label">Pogotowie elektryczne</div>
+      </div>
+      <div class="switch" data-target="100" data-suffix="+">
+        <div class="switch-toggle"><div class="switch-knob"></div></div>
+        <div class="switch-value">0</div>
+        <div class="switch-label">Zrealizowanych zleceń</div>
+      </div>
+      <div class="switch" data-target="60" data-suffix=" min">
+        <div class="switch-toggle"><div class="switch-knob"></div></div>
+        <div class="switch-value">0</div>
+        <div class="switch-label">Średni czas dojazdu</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="trust-strip">
+  <div class="trust-inner">
+    <div class="trust-item"><svg class="icon"><use href="#i-shield"/></svg> Ubezpieczenie OC na każde zlecenie</div>
+    <div class="trust-item"><svg class="icon"><use href="#i-check"/></svg> Gwarancja na wykonane prace</div>
+    <div class="trust-item"><svg class="icon"><use href="#i-user"/></svg> Indywidualne podejście do każdego klienta</div>
+    <div class="trust-item"><svg class="icon"><use href="#i-clock"/></svg> Szybki dojazd — Lublin i okolice</div>
+  </div>
+</section>
+
+<section class="services" id="uslugi">
+  <div class="section-head reveal">
+    <p class="eyebrow"><span class="dot"></span> Schemat usług</p>
+    <h2>Wszystko, czego potrzebuje Twoja instalacja</h2>
+    <p>Od pierwszego pomiaru po pogotowie w środku nocy — ogarniamy każdy obwód w Twoim domu lub firmie.</p>
+  </div>
+  <div class="services-grid reveal-stagger">
+    <article class="service-card">
+      <span class="service-num">OBWÓD 01</span>
+      <div class="service-icon"><svg class="icon"><use href="#i-bolt"/></svg></div>
+      <h3>Instalacje elektryczne</h3>
+      <p>Nowe instalacje, modernizacje, montaż rozdzielnic i osprzętu — od projektu po pierwsze włączenie prądu.</p>
+      <a href="tel:+48736872177" class="service-link">Zapytaj o termin →</a>
+    </article>
+    <article class="service-card">
+      <span class="service-num">OBWÓD 02</span>
+      <div class="service-icon"><svg class="icon"><use href="#i-gauge"/></svg></div>
+      <h3>Pomiary elektryczne</h3>
+      <p>Pomiary ochronne, protokoły i przeglądy wymagane przez prawo, administrację i ubezpieczyciela.</p>
+      <a href="tel:+48736872177" class="service-link">Zapytaj o termin →</a>
+    </article>
+    <article class="service-card">
+      <span class="service-num">OBWÓD 03</span>
+      <div class="service-icon"><svg class="icon"><use href="#i-camera"/></svg></div>
+      <h3>Monitoring CCTV</h3>
+      <p>Kamery, które widzą wszystko — montaż, konfiguracja i podgląd online z telefonu z każdego miejsca.</p>
+      <a href="tel:+48736872177" class="service-link">Zapytaj o termin →</a>
+    </article>
+    <article class="service-card">
+      <span class="service-num">OBWÓD 04</span>
+      <div class="service-icon"><svg class="icon"><use href="#i-bell"/></svg></div>
+      <h3>Alarmy i zabezpieczenia</h3>
+      <p>Systemy alarmowe chroniące dom i firmę przed włamaniem — całodobowy spokój bez kompromisów.</p>
+      <a href="tel:+48736872177" class="service-link">Zapytaj o termin →</a>
+    </article>
+    <article class="service-card">
+      <span class="service-num">OBWÓD 05</span>
+      <div class="service-icon"><svg class="icon"><use href="#i-home"/></svg></div>
+      <h3>Smart Home</h3>
+      <p>Automatyka budynkowa — światło, ogrzewanie i rolety pod kontrolą jednego dotyku na telefonie.</p>
+      <a href="tel:+48736872177" class="service-link">Zapytaj o termin →</a>
+    </article>
+    <article class="service-card">
+      <span class="service-num">OBWÓD 06</span>
+      <div class="service-icon"><svg class="icon"><use href="#i-clock"/></svg></div>
+      <h3>Pogotowie elektryczne 24/7</h3>
+      <p>Awaria w nocy? Dojeżdżamy nawet w 60 minut i bezpiecznie przywracamy prąd w Twoim domu.</p>
+      <a href="tel:+48736872177" class="service-link">Zadzwoń teraz →</a>
+    </article>
+  </div>
+</section>
+
+<section class="portfolio" id="realizacje">
+  <div class="section-head reveal">
+    <p class="eyebrow"><span class="dot"></span> Realizacje</p>
+    <h2>Efekty, które mówią same za siebie</h2>
+    <p>Wybrane projekty zrealizowane w Lublinie i okolicach — od rozdzielnic po pełną automatykę domu.</p>
+  </div>
+  <div class="portfolio-grid reveal-stagger">
+    <div class="portfolio-item large">
+      <img src="https://picsum.photos/seed/futurhome-rozdzielnia/900/900" alt="Nowo zamontowana rozdzielnica elektryczna w domu jednorodzinnym" width="900" height="900" loading="lazy">
+      <div class="portfolio-overlay"><p class="portfolio-cat">Rozdzielnice</p><h3>Modernizacja rozdzielnicy głównej</h3></div>
+    </div>
+    <div class="portfolio-item wide">
+      <img src="https://picsum.photos/seed/futurhome-monitoring/900/450" alt="Montaż kamer monitoringu CCTV na elewacji domu" width="900" height="450" loading="lazy">
+      <div class="portfolio-overlay"><p class="portfolio-cat">Monitoring CCTV</p><h3>System kamer dla domu jednorodzinnego</h3></div>
+    </div>
+    <div class="portfolio-item">
+      <img src="https://picsum.photos/seed/futurhome-instalacja/450/450" alt="Nowa instalacja elektryczna w trakcie remontu mieszkania" width="450" height="450" loading="lazy">
+      <div class="portfolio-overlay"><p class="portfolio-cat">Instalacje</p><h3>Instalacja od podstaw</h3></div>
+    </div>
+    <div class="portfolio-item">
+      <img src="https://picsum.photos/seed/futurhome-pomiary/450/450" alt="Pomiary elektryczne i protokół odbioru instalacji" width="450" height="450" loading="lazy">
+      <div class="portfolio-overlay"><p class="portfolio-cat">Pomiary</p><h3>Protokół pomiarów ochronnych</h3></div>
+    </div>
+    <div class="portfolio-item wide">
+      <img src="https://picsum.photos/seed/futurhome-smarthome/900/450" alt="Panel sterowania automatyką smart home zamontowany na ścianie" width="900" height="450" loading="lazy">
+      <div class="portfolio-overlay"><p class="portfolio-cat">Smart Home</p><h3>Automatyka świateł i rolet</h3></div>
+    </div>
+    <div class="portfolio-item wide">
+      <img src="https://picsum.photos/seed/futurhome-alarm/900/450" alt="Montaż czujnika systemu alarmowego w biurze" width="900" height="450" loading="lazy">
+      <div class="portfolio-overlay"><p class="portfolio-cat">Alarmy</p><h3>Zabezpieczenie obiektu biurowego</h3></div>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials" id="opinie">
+  <div class="slider">
+    <div class="section-head light reveal">
+      <p class="eyebrow eyebrow-light"><span class="dot"></span> Opinie klientów</p>
+      <h2>5.0★ — co mówią klienci Futurhome</h2>
+    </div>
+    <div class="slider-viewport">
+      <div class="slider-track" id="sliderTrack">
+        <div class="testimonial-card">
+          <div class="testimonial-inner">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-quote">Pan Przemek przyjechał w godzinę i uratował sytuację — awaria w rozdzielnicy w sobotni wieczór, a u nas już o 21 było światło.</p>
+            <div class="testimonial-author">
+              <img class="testimonial-avatar" src="https://picsum.photos/seed/opinia1/100/100" alt="" width="46" height="46" loading="lazy">
+              <div><div class="testimonial-name">Mateusz G.</div><div class="testimonial-loc">Lublin</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-inner">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-quote">Profesjonalny montaż instalacji w całym domu. Czysto, na czas, zgodnie z projektem. Polecam każdemu, kto szuka solidnego elektryka.</p>
+            <div class="testimonial-author">
+              <img class="testimonial-avatar" src="https://picsum.photos/seed/opinia2/100/100" alt="" width="46" height="46" loading="lazy">
+              <div><div class="testimonial-name">Anna K.</div><div class="testimonial-loc">Świdnik</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-inner">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-quote">Monitoring i alarm skonfigurowane w jeden dzień, wszystko działa z telefonu. Wreszcie czujemy się bezpiecznie we własnym domu.</p>
+            <div class="testimonial-author">
+              <img class="testimonial-avatar" src="https://picsum.photos/seed/opinia3/100/100" alt="" width="46" height="46" loading="lazy">
+              <div><div class="testimonial-name">Tomasz W.</div><div class="testimonial-loc">Lublin</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-inner">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-quote">Wezwałam pogotowie elektryczne o 23:00 — odebrał telefon, przyjechał, naprawił. Bez awantur, bez zawyżonych cen.</p>
+            <div class="testimonial-author">
+              <img class="testimonial-avatar" src="https://picsum.photos/seed/opinia4/100/100" alt="" width="46" height="46" loading="lazy">
+              <div><div class="testimonial-name">Karolina P.</div><div class="testimonial-loc">Niemce</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-inner">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-quote">Smart home, który faktycznie działa — światła, ogrzewanie, rolety. Przemek wszystko wyjaśnił krok po kroku, bez technicznego żargonu.</p>
+            <div class="testimonial-author">
+              <img class="testimonial-avatar" src="https://picsum.photos/seed/opinia5/100/100" alt="" width="46" height="46" loading="lazy">
+              <div><div class="testimonial-name">Marek S.</div><div class="testimonial-loc">Lublin</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slider-controls">
+      <button class="slider-arrow" id="sliderPrev" aria-label="Poprzednia opinia"><svg class="icon"><use href="#i-arrow-left"/></svg></button>
+      <div class="slider-dots" id="sliderDots"></div>
+      <button class="slider-arrow" id="sliderNext" aria-label="Następna opinia"><svg class="icon"><use href="#i-arrow-right"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<section class="owner" id="o-nas">
+  <div class="owner-media reveal">
+    <img src="https://picsum.photos/seed/futurhome-wlasciciel/800/1000" alt="Przemysław Huszaluk, właściciel firmy Futurhome, podczas pracy" width="800" height="1000" loading="lazy">
+  </div>
+  <div class="owner-content reveal">
+    <p class="eyebrow"><span class="dot"></span> Poznaj właściciela</p>
+    <h2>Przemysław Huszaluk</h2>
+    <span class="owner-role">Założyciel Futurhome</span>
+    <p>Elektryką zajmuję się od lat — zaczynałem od pojedynczych zleceń u znajomych, dziś za Futurhome stoi ponad 100 zrealizowanych instalacji, systemów monitoringu i wdrożeń smart home w Lublinie i okolicach.</p>
+    <p>Każde zlecenie traktuję tak, jakbym wykonywał je we własnym domu — z tą samą dbałością o szczegóły, bezpieczeństwo i porządek po pracy. Dlatego klienci wracają, polecają mnie rodzinie i sąsiadom, a oceny w Google mówią same za siebie.</p>
+    <p>Jeśli potrzebujesz elektryka, na którego można liczyć — w dzień, w nocy, w nagłej sytuacji — jestem jednym telefonem od Ciebie.</p>
+    <div class="owner-signature">Przemysław Huszaluk<span>Elektryk Futurhome, Lublin</span></div>
+  </div>
+</section>
+
+<section class="calculator" id="kalkulator">
+  <div class="calc-card reveal">
+    <div class="calc-info">
+      <p class="eyebrow eyebrow-light"><span class="dot"></span> Kalkulator wyceny</p>
+      <h2>Sprawdź szacunkowy koszt w 30 sekund</h2>
+      <p>Zaznacz, czego potrzebujesz, a my oddzwonimy z dokładną wyceną w ciągu 15 minut — bez zobowiązań i bez naliczania kosztów za telefon.</p>
+    </div>
+    <form class="calc-form" id="calcForm">
+      <div class="calc-options">
+        <label class="calc-option"><input type="checkbox" data-min="8000" data-max="25000"> Dom</label>
+        <label class="calc-option"><input type="checkbox" data-min="3000" data-max="9000"> Mieszkanie</label>
+        <label class="calc-option"><input type="checkbox" data-min="1500" data-max="6000"> Monitoring</label>
+        <label class="calc-option"><input type="checkbox" data-min="1200" data-max="4000"> Alarm</label>
+        <label class="calc-option"><input type="checkbox" data-min="4000" data-max="15000"> Smart Home</label>
+      </div>
+      <div class="calc-result">
+        <span class="calc-result-label">Szacowany koszt</span>
+        <span class="calc-result-value" id="calcValue">Wybierz usługi powyżej</span>
+      </div>
+      <div class="calc-contact">
+        <input type="tel" placeholder="Twój numer telefonu" required aria-label="Numer telefonu">
+        <button type="submit" class="btn btn-primary btn-lg">Oddzwonimy z wyceną w 15 minut</button>
+      </div>
+      <p class="calc-note">Wycena orientacyjna. Ostateczny koszt potwierdzamy po krótkiej rozmowie telefonicznej.</p>
+      <div class="form-success" id="calcSuccess">Dziękujemy! Oddzwonimy w ciągu 15 minut z wyceną dopasowaną do Twojego zlecenia.</div>
+    </form>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="section-head reveal">
+    <p class="eyebrow"><span class="dot"></span> FAQ</p>
+    <h2>Najczęstsze pytania</h2>
+    <p>Odpowiedzi na pytania, które najczęściej słyszymy od klientów z Lublina i okolic.</p>
+  </div>
+  <div class="faq-list reveal">
+    <div class="faq-item">
+      <button class="faq-question">Ile kosztuje wezwanie elektryka w Lublinie?<span class="faq-icon"></span></button>
+      <div class="faq-answer"><p>Koszt zależy od zakresu prac i pory wizyty. Po telefonie podajemy orientacyjną wycenę, a ostateczna kwota jest ustalana przed rozpoczęciem prac — bez niespodzianek na końcu.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Czy Futurhome ma ubezpieczenie OC?<span class="faq-icon"></span></button>
+      <div class="faq-answer"><p>Tak, każda realizacja jest objęta ubezpieczeniem OC, co daje pełne bezpieczeństwo zarówno dla mieszkania, jak i dla całego budynku.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Jak szybko mogę liczyć na pomoc w trybie pogotowia 24/7?<span class="faq-icon"></span></button>
+      <div class="faq-answer"><p>Na terenie Lublina i najbliższych okolic średni czas dojazdu wynosi około 60 minut, niezależnie od godziny — pogotowie elektryczne działa całą dobę, siedem dni w tygodniu.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Jaki jest obszar działania firmy Futurhome?<span class="faq-icon"></span></button>
+      <div class="faq-answer"><p>Obsługujemy Lublin oraz okolice w zasięgu szybkiego dojazdu — w przypadku dalszych lokalizacji termin ustalamy indywidualnie.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Czy wykonujecie pomiary elektryczne i protokoły?<span class="faq-icon"></span></button>
+      <div class="faq-answer"><p>Tak, wykonujemy pomiary ochronne instalacji oraz wydajemy protokoły wymagane przez administrację budynku, ubezpieczyciela lub straż pożarną.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Czy montujecie monitoring i smart home w starszych budynkach?<span class="faq-icon"></span></button>
+      <div class="faq-answer"><p>Tak, monitoring CCTV, alarmy i automatykę domową montujemy zarówno w nowych, jak i starszych instalacjach — każdy projekt dopasowujemy indywidualnie do budynku.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="kontakt">
+  <div class="contact-grid">
+    <div class="contact-info reveal">
+      <p class="eyebrow eyebrow-light"><span class="dot"></span> Kontakt</p>
+      <h2>Potrzebujesz elektryka? Zadzwoń teraz — odbieramy 24/7.</h2>
+      <a href="tel:+48736872177" class="btn btn-primary btn-lg">
+        <svg class="icon" style="width:18px;height:18px"><use href="#i-phone"/></svg>
+        736 872 177
+      </a>
+      <div class="contact-details">
+        <span><svg class="icon"><use href="#i-home"/></svg> Lublin i okolice</span>
+        <span><svg class="icon"><use href="#i-form"/></svg> biuro@futurhome.pl</span>
+        <span><svg class="icon"><use href="#i-clock"/></svg> Pogotowie elektryczne: 24/7</span>
+      </div>
+    </div>
+    <form class="contact-form reveal" id="contactForm">
+      <label for="cf-name">Imię i nazwisko</label>
+      <input type="text" id="cf-name" placeholder="Jan Kowalski" required>
+      <label for="cf-phone">Telefon</label>
+      <input type="tel" id="cf-phone" placeholder="600 000 000" required>
+      <label for="cf-service">Czego potrzebujesz?</label>
+      <select id="cf-service" required>
+        <option value="" disabled selected>Wybierz usługę</option>
+        <option>Instalacja elektryczna</option>
+        <option>Pomiary elektryczne</option>
+        <option>Monitoring CCTV</option>
+        <option>Alarm i zabezpieczenia</option>
+        <option>Smart Home</option>
+        <option>Pogotowie elektryczne 24/7</option>
+      </select>
+      <button type="submit" class="btn btn-primary btn-block">Wyślij zapytanie</button>
+      <div class="form-success" id="contactSuccess">Dziękujemy! Wiadomość dotarła — odezwiemy się jak najszybciej.</div>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="#hero" class="logo">
+        <span class="logo-mark"><svg class="icon" stroke="none"><use href="#i-bolt"/></svg></span>
+        Futurhome
+      </a>
+      <p>Profesjonalne instalacje elektryczne, monitoring, alarmy i smart home. Pogotowie elektryczne 24/7 w Lublinie i okolicach.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Strona</h4>
+      <a href="#uslugi">Usługi</a>
+      <a href="#realizacje">Realizacje</a>
+      <a href="#opinie">Opinie</a>
+      <a href="#o-nas">O nas</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div class="footer-col">
+      <h4>Kontakt</h4>
+      <a href="tel:+48736872177">736 872 177</a>
+      <a href="mailto:biuro@futurhome.pl">biuro@futurhome.pl</a>
+      <a href="#kontakt">Lublin i okolice</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Futurhome — Przemysław Huszaluk. Wszystkie prawa zastrzeżone.</span>
+    <span>Pogotowie elektryczne 24/7 · Ocena 5.0★ w Google</span>
+  </div>
+</footer>
+
+<div class="mobile-cta">
+  <a href="tel:+48736872177" class="mobile-cta-btn call"><svg class="icon"><use href="#i-phone"/></svg>Zadzwoń</a>
+  <a href="https://wa.me/48736872177" class="mobile-cta-btn whatsapp"><svg class="icon"><use href="#i-whatsapp"/></svg>WhatsApp</a>
+  <a href="#kontakt" class="mobile-cta-btn form"><svg class="icon"><use href="#i-form"/></svg>Formularz</a>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+  var nav = document.getElementById('nav');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 40) { nav.classList.add('scrolled'); }
+    else { nav.classList.remove('scrolled'); }
+  });
+
+  var revealEls = document.querySelectorAll('.reveal, .reveal-stagger');
+  var revealObserver = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  revealEls.forEach(function (el) { revealObserver.observe(el); });
+
+  var switches = document.querySelectorAll('.switch');
+  var panelObserver = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('on');
+        var valueEl = entry.target.querySelector('.switch-value');
+        var target = parseFloat(entry.target.dataset.target);
+        var suffix = entry.target.dataset.suffix || '';
+        var decimals = entry.target.dataset.decimal ? parseInt(entry.target.dataset.decimal, 10) : 0;
+        var duration = 1300;
+        var start = null;
+        function step(timestamp) {
+          if (start === null) { start = timestamp; }
+          var progress = Math.min((timestamp - start) / duration, 1);
+          var current = target * progress;
+          valueEl.textContent = (decimals ? current.toFixed(decimals) : Math.floor(current)) + suffix;
+          if (progress < 1) { requestAnimationFrame(step); }
+          else { valueEl.textContent = (decimals ? target.toFixed(decimals) : target) + suffix; }
+        }
+        requestAnimationFrame(step);
+        panelObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.4 });
+  switches.forEach(function (el) { panelObserver.observe(el); });
+
+  var track = document.getElementById('sliderTrack');
+  var cards = document.querySelectorAll('.testimonial-card');
+  var dotsContainer = document.getElementById('sliderDots');
+  var current = 0;
+
+  cards.forEach(function (_, i) {
+    var dot = document.createElement('button');
+    dot.className = 'slider-dot' + (i === 0 ? ' active' : '');
+    dot.setAttribute('aria-label', 'Pokaż opinię numer ' + (i + 1));
+    dot.addEventListener('click', function () { goTo(i); });
+    dotsContainer.appendChild(dot);
+  });
+
+  var dots = document.querySelectorAll('.slider-dot');
+
+  function goTo(index) {
+    current = (index + cards.length) % cards.length;
+    track.style.transform = 'translateX(-' + (current * 100) + '%)';
+    dots.forEach(function (d, i) { d.classList.toggle('active', i === current); });
+  }
+
+  document.getElementById('sliderPrev').addEventListener('click', function () { goTo(current - 1); });
+  document.getElementById('sliderNext').addEventListener('click', function () { goTo(current + 1); });
+
+  var autoplay = setInterval(function () { goTo(current + 1); }, 7000);
+  track.addEventListener('mouseenter', function () { clearInterval(autoplay); });
+
+  document.querySelectorAll('.faq-question').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var item = btn.closest('.faq-item');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function (i) { i.classList.remove('open'); });
+      if (!isOpen) { item.classList.add('open'); }
+    });
+  });
+
+  var calcOptions = document.querySelectorAll('.calc-option input');
+  var calcValue = document.getElementById('calcValue');
+
+  calcOptions.forEach(function (input) {
+    input.addEventListener('change', function () {
+      input.closest('.calc-option').classList.toggle('checked', input.checked);
+      updateCalc();
+    });
+  });
+
+  function updateCalc() {
+    var min = 0, max = 0, any = false;
+    calcOptions.forEach(function (input) {
+      if (input.checked) {
+        any = true;
+        min += parseInt(input.dataset.min, 10);
+        max += parseInt(input.dataset.max, 10);
+      }
+    });
+    if (!any) { calcValue.textContent = 'Wybierz usługi powyżej'; return; }
+    calcValue.textContent = min.toLocaleString('pl-PL') + ' – ' + max.toLocaleString('pl-PL') + ' zł';
+  }
+
+  document.getElementById('calcForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var msg = document.getElementById('calcSuccess');
+    msg.classList.add('show');
+    setTimeout(function () { msg.classList.remove('show'); }, 6000);
+  });
+
+  document.getElementById('contactForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var msg = document.getElementById('contactSuccess');
+    msg.classList.add('show');
+    this.reset();
+    setTimeout(function () { msg.classList.remove('show'); }, 6000);
+  });
+
+});
+</script>
+</body>
+</html>
